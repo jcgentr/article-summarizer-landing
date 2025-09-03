@@ -64,8 +64,8 @@ export default function Home() {
               className="relative h-14 bg-background hover:bg-background/80 border-0"
               asChild
             >
-              <Link href="https://demo.getgistr.com" target="_blank">
-                Try Demo
+              <Link href="https://app.getgistr.com" target="_blank">
+                Get Started
                 <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
               </Link>
             </Button>
