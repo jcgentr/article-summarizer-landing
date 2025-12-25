@@ -305,14 +305,6 @@ export default function Home() {
               <ul className="space-y-2">
                 <li>
                   <Link
-                    href="https://demo.getgistr.com"
-                    className="text-sm text-white/90 hover:text-white"
-                  >
-                    Demo
-                  </Link>
-                </li>
-                <li>
-                  <Link
                     href="#pricing"
                     className="text-sm text-white/90 hover:text-white"
                   >
